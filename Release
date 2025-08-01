@@ -1,7 +1,17 @@
-Origin: Company32
-Label: Company32 APT Repo
-Suite: stable
-Codename: c32
-Architecture: arm64
-Components: main
-Description: Company32 public packages
+Date: Fri, 01 Aug 2025 00:25:21 +0000
+MD5Sum:
+ 2f48565551069e9341f3580bb4a67240              472 Packages
+ 23184c842557471b04cf6d37cebe9cd8              367 Packages.gz
+ b5dcf8f535f412d9bcd7c81fe09f98d0               38 Release
+SHA1:
+ c9bb8761c3c7db4546c7468d2764d923b61c9ad5              472 Packages
+ b1604f1b5dd047f16d09a35dd7c0f7f994e8294f              367 Packages.gz
+ d39507de4d40d5f7b73426c56064820cc8c0f5a5               38 Release
+SHA256:
+ 59974e20e3400b3fa59b5f9a9250a088dcd0c49c6bf1cee8d309ade30d0c1e54              472 Packages
+ 8d8d1b9975dcbbae8544850fb4db931006a5dd4182c8929284f480325b232b6a              367 Packages.gz
+ 841221f265295adb3e257e341aaf02c47500caf514e99a477cf99b1597f3a4e1               38 Release
+SHA512:
+ 43ab84dd4979352e5ae43a3540a38c78c45cc8785b2fd3fc3dea5f3ac021d6d169bead783130f22d8fac974132504c625b3b90975c0bd36ebdc31bd454461c1a              472 Packages
+ 08a6d6e874974eaba21ab72efbd59baa24c7e464983ee2ba7525d251fe3523b6b98759bba21178ae0d21b3fe8230789423752e764525771df06e0fae8ee8ccd4              367 Packages.gz
+ 37f111c78a15da63da840a73bd39f31e2f26361949f43107837f859227ccc2876ee82b0b796a2c0b015978bb8b6a5fc0ea570859b1703f8cffecbd3539aaf720               38 Release
