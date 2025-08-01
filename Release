@@ -1,0 +1,7 @@
+Origin: Company32
+Label: Company32 APT Repo
+Suite: stable
+Codename: c32
+Architecture: arm64
+Components: main
+Description: Company32 public packages

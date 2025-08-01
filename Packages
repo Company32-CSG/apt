@@ -1,0 +1,13 @@
+Package: llvm-c32
+Version: 20.1.8-rc1
+Architecture: arm64
+Maintainer: Robin Israel <risrael@company32.com>
+Filename: pool/main/c32-llvm-20.1.8-rc1_arm64.deb
+Size: 574
+MD5sum: 74338093419b1ab898b34fa35939f4ff
+SHA1: ce8e88258155361f29511170004d620a293c3f67
+SHA256: db0530e5fee350a919bb1932049fca8a4ac481f3da02a2fa2c6bcc4ed4bfa4e7
+Section: devel
+Priority: optional
+Description: Custom Clang/LLVM build with enhanced hover and completion. Also includes C32 Doxygen  support.
+
